@@ -1,0 +1,5 @@
+#include "resources.h"
+
+IDI_ICON  ICON "icon.ico"
+
+1 RT_MANIFEST "RecycleBinManager.exe.manifest"
